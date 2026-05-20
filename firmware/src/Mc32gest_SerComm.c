@@ -33,7 +33,7 @@ bool GetMessage(int8_t *USBReadBuffer, S_ParamGen *pParam, bool *SaveTodo)
     }
     
     //Check la fin de la trame
-    if (strchr((const char *)USBReadBuffer, '#') != NULL)
+    if (strchr((const char *)USBReadBuffer, '#') == NULL)
     {
         return false;
     }
